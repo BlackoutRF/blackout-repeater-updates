@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "latestAppVersion": "2.0.7",
+  "latestPackVersion": "2026.12.20-1",
+  "publishedAt": "2026-12-20T06:37:44Z",
+  "releaseNotes": [
+    "Tactical BlackoutRF launcher icon on iOS & Android",
+    "133 offline radios in Button Coach (Yaesu FT-857D, Quansheng, Icom, Kenwood, Elecraft, Motorola & more) with compatibility guard",
+    "Green rounded ScrollableChipRail selector bars across all 7 screens",
+    "Multi-band combination filters (6m, 2m, 1.25m, 70cm, 33cm, 23cm) on Repeaters & Maps",
+    "Full Repeater More Info sheet with offline 821K FCC ownership lookup & RF specs",
+    "Wireless OTA updates with Auto-Update toggle & main-screen UPDATE AVAILABLE alert"
+  ],
+  "otaPackUrl": "https://raw.githubusercontent.com/BlackoutRF/blackout-repeater-updates/main/packs/pack-2026.12.20-1.json",
+  "androidApkUrl": "",
+  "iosInfoUrl": ""
+}
