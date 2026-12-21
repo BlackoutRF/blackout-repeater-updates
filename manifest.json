@@ -1,17 +1,20 @@
 {
   "schemaVersion": 1,
-  "latestAppVersion": "2.0.7",
-  "latestPackVersion": "2026.12.20-1",
-  "publishedAt": "2026-12-20T07:12:19Z",
+  "appName": "Blackout Recon",
+  "brandTitle": "BLACKOUT RECON",
+  "brandSubtitle": "by BlackoutRF",
+  "latestAppVersion": "2.0.8",
+  "latestPackVersion": "2026.12.21-1",
+  "publishedAt": "2026-12-21T05:32:17Z",
   "releaseNotes": [
-    "Tactical BlackoutRF launcher icon on iOS & Android",
-    "133 offline radios in Button Coach (Yaesu FT-857D, Quansheng, Icom, Kenwood, Elecraft, Motorola & more) with compatibility guard",
-    "Green rounded ScrollableChipRail selector bars across all 7 screens",
-    "Multi-band combination filters (6m, 2m, 1.25m, 70cm, 33cm, 23cm) on Repeaters & Maps",
-    "Full Repeater More Info sheet with offline 821K FCC ownership lookup & RF specs",
-    "Wireless OTA updates with Auto-Update toggle & main-screen UPDATE AVAILABLE alert"
+    "Rebranded to Blackout Recon by BlackoutRF across launcher icon, splash screen, and all 7 in-app headers",
+    "New emerald radar, radio tower & orbiting satellite tactical icon on Android and iOS",
+    "Seamless in-place upgrade from v2.0.7 preserving saved settings, Friends & Family favorites, and unlock codes",
+    "133 offline radios in Button Coach, green ScrollableChipRail bars, multi-band (6m-23cm) filters, and keyless ArcGIS maps"
   ],
-  "otaPackUrl": "https://raw.githubusercontent.com/BlackoutRF/blackout-repeater-updates/main/packs/pack-2026.12.20-1.json",
-  "androidApkUrl": "",
-  "iosInfoUrl": ""
+  "otaPackUrl": "https://raw.githubusercontent.com/BlackoutRF/blackout-repeater-updates/main/packs/pack-2026.12.21-1.json",
+  "androidApkUrl": "https://github.com/BlackoutRF/blackout-repeater-updates/releases/download/v2.0.8/BlackoutRecon-v2.0.8-android.apk",
+  "androidApkSha256": "d985e6d12f312f3447f3c4bcaf18ecd1a89653e0d24b00ba83c395788d3dd54a",
+  "androidApkBytes": 114304587,
+  "iosInfoUrl": "https://github.com/BlackoutRF/blackout-repeater-updates/releases/tag/v2.0.8"
 }
