@@ -1,0 +1,11 @@
+{
+  "packVersion": "2026.12.21-1",
+  "appVersion": "2.0.8",
+  "publishedAt": "2026-12-21T05:32:17Z",
+  "brandTitle": "BLACKOUT RECON",
+  "brandSubtitle": "by BlackoutRF",
+  "notice": "Upgraded to Blackout Recon v2.0.8 by BlackoutRF \u2014 new tactical radar/tower/satellite icon & unified emerald headers across all 7 screens.",
+  "coachPatchCount": 133,
+  "repeaterPatchCount": 0,
+  "androidApkSha256": "d985e6d12f312f3447f3c4bcaf18ecd1a89653e0d24b00ba83c395788d3dd54a"
+}
