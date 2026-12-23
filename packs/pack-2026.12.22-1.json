@@ -1,0 +1,11 @@
+{
+  "packVersion": "2026.12.22-1",
+  "appVersion": "2.0.9",
+  "publishedAt": "2026-12-23T05:40:47Z",
+  "brandTitle": "BLACKOUT RECON",
+  "brandSubtitle": "by BlackoutRF",
+  "notice": "Upgraded to Blackout Recon v2.0.9 \u2014 Phase 1 Hands-Free Intertie Roam (Tier 3), offline Intertie DB, TTS cues, and iOS PC sideload update banner.",
+  "coachPatchCount": 133,
+  "repeaterPatchCount": 5,
+  "androidApkSha256": "11aec9a884942cff095e8b79f5d2fcf04c05ed76af8b70ffde0092b0d87a5fde"
+}
