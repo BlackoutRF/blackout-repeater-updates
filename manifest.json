@@ -3,18 +3,18 @@
   "appName": "Blackout Recon",
   "brandTitle": "BLACKOUT RECON",
   "brandSubtitle": "by BlackoutRF",
-  "latestAppVersion": "2.0.8",
-  "latestPackVersion": "2026.12.21-1",
-  "publishedAt": "2026-12-21T05:32:17Z",
+  "latestAppVersion": "2.0.9",
+  "latestPackVersion": "2026.12.22-1",
+  "publishedAt": "2026-12-23T05:40:47Z",
   "releaseNotes": [
-    "Rebranded to Blackout Recon by BlackoutRF across launcher icon, splash screen, and all 7 in-app headers",
-    "New emerald radar, radio tower & orbiting satellite tactical icon on Android and iOS",
-    "Seamless in-place upgrade from v2.0.7 preserving saved settings, Friends & Family favorites, and unlock codes",
-    "133 offline radios in Button Coach, green ScrollableChipRail bars, multi-band (6m-23cm) filters, and keyless ArcGIS maps"
+    "Phase 1 Hands-Free Intertie Roam (Tier 3) with KISS driving banner (Green/Amber/Red) on Repeaters & Live Map",
+    "Offline Intertie Network DB: Intermountain Intertie (RF), Sinbad/Skyline (RF), Evergreen, Colorado Connection, and WIN System (skipped in Blackout RF-Only Mode)",
+    "30s / 1.0 mi (1.6 km) roam engine with +6.0 dB switch hysteresis, OFF_LINK/DOWN exclusion, CAT squelch/PTT idle guard, and dual-unit TTS voice cues",
+    "Fixed iOS Update Modal with clear amber PC sideload banner for native IPA upgrades; seamless in-place Android upgrade from v2.0.7 / v2.0.8"
   ],
-  "otaPackUrl": "https://raw.githubusercontent.com/BlackoutRF/blackout-repeater-updates/main/packs/pack-2026.12.21-1.json",
-  "androidApkUrl": "https://github.com/BlackoutRF/blackout-repeater-updates/releases/download/v2.0.8/BlackoutRecon-v2.0.8-android.apk",
-  "androidApkSha256": "d985e6d12f312f3447f3c4bcaf18ecd1a89653e0d24b00ba83c395788d3dd54a",
-  "androidApkBytes": 114304587,
-  "iosInfoUrl": "https://github.com/BlackoutRF/blackout-repeater-updates/releases/tag/v2.0.8"
+  "otaPackUrl": "https://raw.githubusercontent.com/BlackoutRF/blackout-repeater-updates/main/packs/pack-2026.12.22-1.json",
+  "androidApkUrl": "https://github.com/BlackoutRF/blackout-repeater-updates/releases/download/v2.0.9/BlackoutRecon-v2.0.9-android.apk",
+  "androidApkSha256": "11aec9a884942cff095e8b79f5d2fcf04c05ed76af8b70ffde0092b0d87a5fde",
+  "androidApkBytes": 114361934,
+  "iosInfoUrl": "https://github.com/BlackoutRF/blackout-repeater-updates/releases/tag/v2.0.9"
 }
